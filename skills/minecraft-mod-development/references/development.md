@@ -11,7 +11,7 @@ Implement code, resources, data, and necessary documentation according to the cu
 - Choose an implementation that meets current needs; new configuration, helpers, abstractions, or libraries require a concrete present use.
 - Use existing project tools and commands. Keep temporary environment adjustments local to the current command or session, without changing unrelated host settings for troubleshooting.
 
-Complete simple tasks directly and advance complex features through the capability slices in Plan. Add logging or state visibility for concrete diagnostic needs. A Debug Panel, fixed test world, unit tests, or GameTest are not mandatory deliverables for every iteration. See [Review](review.md) for default validation and player responsibilities.
+Complete simple tasks directly and advance complex features through the capability slices in Plan. Add logging or state visibility for concrete diagnostic needs. Add test infrastructure when required by the project or when it serves a specific validation need. See [Review](review.md) for default checks and in-game testing.
 
 ## Handle discoveries during implementation
 
@@ -23,4 +23,4 @@ Check new user requests against the current scope. Keep unrelated improvements a
 
 Confirm that relevant code, resources, data, and documentation are synchronized, inspect the complete change, and enter Review. Reuse the existing Plan to record actual changes and necessary limitations; small edits need no separate phase report.
 
-Development completion means the implementation is ready for inspection. Review reports structural, build, and startup results before handing gameplay testing to the player.
+Development completion means the implementation is ready for inspection. Continue with [Review](review.md) for validation and handoff.

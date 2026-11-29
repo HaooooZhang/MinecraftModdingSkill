@@ -2,7 +2,7 @@
 name: minecraft-mod-development
 description: Plan, implement, and review Minecraft mod changes against an accepted Design or a clear maintenance baseline. Use for technical implementation planning, feature development, bug fixes, bounded ports, implementation review, and player-feedback follow-up. Return unresolved mechanism or architecture decisions to Design.
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Minecraft Mod Development
@@ -15,13 +15,13 @@ Inspect the request, repository, and existing materials to choose the entry stag
 
 - To create or revise an implementation plan, read [Plan](references/plan.md).
 - To implement an accepted feature or fix a defect, read [Development](references/development.md). Fill any necessary planning gaps for the current task first.
-- To inspect changes, check builds and startup, or process player feedback, read [Review](references/review.md). A standalone Review inspects and reports; fixes depend on the user's authorization.
+- To inspect changes, verify builds and gameplay, or process player feedback, read [Review](references/review.md). A standalone Review inspects and reports; fixes depend on the user's authorization.
 - For API research, implementation choices, or code style during Plan and Development, read the shared [technical and style baseline](references/technical-baseline.md).
 
 ```text
 Design Output / clear maintenance baseline
   -> Plan -> Development -> Review
-  -> Player gameplay testing -> Feedback and routing
+  -> Gameplay verification and player feedback -> Routing
 ```
 
 Resume from an existing Plan, implementation, or player feedback when appropriate. Complete only the requested stage when the user asks solely for Plan or Review. Stage routing does not switch Harness collaboration modes; when Harness Plan mode is active, follow its execution restrictions and output requirements.
@@ -55,8 +55,4 @@ Use `minecraft-mod-design` for mechanism or architecture questions when availabl
 
 ## Default completion and handoff
 
-Plan must directly guide implementation. After Development completes the current scope, Review checks structure, build, and startup on the relevant runtime side. Once those checks pass, provide a short player testing checklist and finish the current implementation turn.
-
-Gameplay behavior, visuals, and experience are tested by the player by default. Operate the game for testing through ComputerUse or any other control channel only when the player explicitly requests it. Do not set up a new automated gameplay testing system by default.
-
-Report build, startup, and gameplay results separately. Identify checks blocked by the environment, and leave player testing pending until feedback arrives. Reuse the project's Plan or handoff record to retain scope, build artifact or implementation location, player testing items, and feedback for continuation.
+Plan must directly guide implementation. After Development completes the current scope, follow [Review](references/review.md) for structure, build, existing code tests, and startup checks. Review also defines when to run world-entry and gameplay checks under conversation or repository authorization, and when to hand reproducible steps to the player.

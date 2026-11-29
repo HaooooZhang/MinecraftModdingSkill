@@ -50,13 +50,13 @@ Keep the plan proportional to the task, with the minimum detail needed to preven
 
 ## Validation and player testing
 
-<Agent structure/build/startup checks, plus player actions and expected results>
+<Review checks and observable gameplay scenarios relevant to the change>
 
 ## Assumptions and open decisions
 
 <Necessary assumptions, missing facts, and blockers; omit when absent>
 ```
 
-Expand schemas, wire formats, migrations, fallback policies, or validation rules only when the task requires them. Plan does not require agent gameplay testing, exhaustive environment matrices, or new test frameworks.
+Expand schemas, wire formats, migrations, fallback policies, or validation rules only when the task requires them. For planned in-game checks, use [Review](review.md) to identify the entry point, required environment, and execution scope.
 
 Follow the required format and restrictions when Harness Plan mode is active; an ordinary planning request does not switch modes. Stop after delivering the plan when planning is all the user requested. When implementation is already authorized, continue to Development as permitted by the active mode.
