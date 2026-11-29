@@ -2,7 +2,7 @@
 name: minecraft-mod-development
 description: Plan, implement, and review Minecraft mod changes against an accepted Design or a clear maintenance baseline. Use for technical implementation planning, feature development, bug fixes, bounded ports, implementation review, and player-feedback follow-up. Return unresolved mechanism or architecture decisions to Design.
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
 ---
 
 # Minecraft Mod Development

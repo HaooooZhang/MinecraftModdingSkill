@@ -10,18 +10,13 @@ Establish the goal, completion criteria, scope, and important tradeoffs. Ask onl
 
 ## 2. Define the implementation approach
 
-Cover the parts relevant to the current mechanisms:
+Describe how each affected behavior will work. Trace its entry points and the flow of control and data through the owning systems. Identify the code and interfaces to reuse and what needs to change under the Architecture Contract. Call out lifecycle, persistence, or resource requirements where they affect the implementation.
 
-- Entry points, owning systems, callers, and dependency direction.
-- Registration, events, commands, interactions, or tick integration.
-- Data definitions, parsing, validation, configuration, and reload.
-- State ownership, lifecycle, persistence, and cleanup.
-- Client/server responsibilities and necessary network synchronization.
-- Placement of UI, input, presentation, and feedback code.
-- Required resources, data generation, tags, recipes, and related content.
-- Host and third-party API integration, isolation, and accepted behavior when absent.
+Use these technical prompts when they affect the current change.
 
-Identify existing implementations to retain and explain necessary technical choices. Choose directory layout, Datagen, Mixin, abstraction layers, and libraries according to project conditions and the Architecture Contract, rather than imposing a generic scaffold.
+- **DataGen.** Decide whether to use DataGen for the affected resources and identify what it will generate.
+- **Server and client boundaries.** Specify which side owns and changes state, and what needs to be synchronized.
+- **Optional dependencies.** Specify where integration code lives, when it is enabled, and how the mod behaves when the dependency is absent.
 
 ## 3. Sequence tasks and preparation
 

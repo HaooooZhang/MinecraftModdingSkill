@@ -20,6 +20,8 @@ If source is unavailable, inspect class signatures or decompile where licensing 
 
 Community examples and other mods are supporting references, not proof that an API is available in the current version. Inspecting source and copying code are separate actions; follow applicable licenses when citing or reusing third-party material.
 
+Read [Mixin](mixin.md) when choosing an extension point that may require bytecode injection, or when changing or diagnosing an existing mixin.
+
 ## Findings and traceability
 
 Keep enough evidence to relocate important findings: documentation URLs and applicable versions, or dependency coordinates/source versions and class/method locations. Reuse task records instead of creating a separate report for every ordinary call.
